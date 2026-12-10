@@ -1,0 +1,9 @@
+name = "fight-club"
+defaultTargets = ["FightClub"]
+
+[[lean_lib]]
+name = "FightClub"
+
+[[lean_exe]]
+name = "simulate"
+root = "Main"
